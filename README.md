@@ -500,3 +500,45 @@ for ticker in (symbols_sorted_data['Ticker'].unique()):
     generateFiles(tickerData, filePath)
 
     print('---------------------------------------------------------------------------------------------')
+
+
+
+
+
+
+
+
+ /agent-reach now see use this skill and research from everywhere
+so firstly we need to do the complete research no implementation only research required so work accordingly we need to download the books research paper articles videos (specified language English only) on the topic trend following Mean Reversal Machine Learning Signals414
+Value Factors389
+Trend Following375
+Unclassified274
+Statistical Arbitrage256
+Portfolio Allocation252
+Backtest Methodology146
+Crypto Systems146
+Macro And Rates124
+Spread Trading108
+Volatility And Options66
+Mean Reversion52
+Quality And Profitability51
+Cross Sectional Momentum42
+Event Driven Systems34
+Intraday And Microstructure28
+Risk And Exits27
+Low Volatility23
+Market Microstructure23
+Carry Systems22
+Volatility18
+Options Risk16
+Equity Valuation11
+Market Methodology9
+Momentum on stocks ,commodities, indices, crypto, agro commodities interest/futures and bonds we need to find all resources for all of this
+- we need to find each and every resource available globally on this topics while finding resources focus on that particular topic i mentioned as i need related to market
+- you need to find all the resources all the books available in this globe
+for example like larry cornnor is the author how many books he wrote how many articles how many strategies in books so thats one author but there would be millions of author available we dont have any actual count so we need to find the all the available options i dont want you to bluff about the numbers i need you to be precise and accurate about numbers with proof if you find any resource then i need the exact link or whatever resource available from where you did find that
+- now see it would be a long horizon task running for weeks and weeks for this if you need to refer any claude documentation for the setup or any kind so refer it use all the platforms and see how long running taskworks in mncs using claude or any other
+- we do have few resources available so you need to find and bifercate from them as we worked on this where we have this /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=research where we have so many resources so bifercate accordingly
+then another resource is share drive /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share
+i did earlier where i download the few things in manan's share /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/Objective rule based biblography and /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/books download and /home/server/Downloads/research-task/books download see here also
+- you need to bifercate the things accordingly what is being downloaded what we already have what we needs to download i need you to workprecisely and accurately about all the resources you provide i need the complete detailed html page for this
