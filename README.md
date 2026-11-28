@@ -504,41 +504,355 @@ for ticker in (symbols_sorted_data['Ticker'].unique()):
 
 
 
+# Nandini Copy this
 
+/agent-reach
 
+Use this skill and all other relevant available skills, MCP servers and research tools to conduct extensive global quantitative financial research.
 
+1. Research Objective
 
- /agent-reach now see use this skill and research from everywhere
-so firstly we need to do the complete research no implementation only research required so work accordingly we need to download the books research paper articles videos (specified language English only) on the topic trend following Mean Reversal Machine Learning Signals414
-Value Factors389
-Trend Following375
-Unclassified274
-Statistical Arbitrage256
-Portfolio Allocation252
-Backtest Methodology146
-Crypto Systems146
-Macro And Rates124
-Spread Trading108
-Volatility And Options66
-Mean Reversion52
-Quality And Profitability51
-Cross Sectional Momentum42
-Event Driven Systems34
-Intraday And Microstructure28
-Risk And Exits27
-Low Volatility23
-Market Microstructure23
-Carry Systems22
-Volatility18
-Options Risk16
-Equity Valuation11
-Market Methodology9
-Momentum on stocks ,commodities, indices, crypto, agro commodities interest/futures and bonds we need to find all resources for all of this
-- we need to find each and every resource available globally on this topics while finding resources focus on that particular topic i mentioned as i need related to market
-- you need to find all the resources all the books available in this globe
-for example like larry cornnor is the author how many books he wrote how many articles how many strategies in books so thats one author but there would be millions of author available we dont have any actual count so we need to find the all the available options i dont want you to bluff about the numbers i need you to be precise and accurate about numbers with proof if you find any resource then i need the exact link or whatever resource available from where you did find that
-- now see it would be a long horizon task running for weeks and weeks for this if you need to refer any claude documentation for the setup or any kind so refer it use all the platforms and see how long running taskworks in mncs using claude or any other
-- we do have few resources available so you need to find and bifercate from them as we worked on this where we have this /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=research where we have so many resources so bifercate accordingly
-then another resource is share drive /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share
-i did earlier where i download the few things in manan's share /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/Objective rule based biblography and /run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/books download and /home/server/Downloads/research-task/books download see here also
-- you need to bifercate the things accordingly what is being downloaded what we already have what we needs to download i need you to workprecisely and accurately about all the resources you provide i need the complete detailed html page for this
+Firstly, we need to conduct complete research. No implementation or downloading is required at this stage.
+
+We need to discover, count, verify and categorize all available English-language resources, including books, research papers, articles, videos, lectures, journals and institutional research on the following topics:
+
+- Machine Learning Signals
+- Value Factors
+- Trend Following
+- Unclassified
+- Statistical Arbitrage
+- Portfolio Allocation
+- Backtest Methodology
+- Crypto Systems
+- Macro and Rates
+- Spread Trading
+- Volatility and Options
+- Mean Reversion
+- Quality and Profitability
+- Cross-Sectional Momentum
+- Event-Driven Systems
+- Intraday and Microstructure
+- Risk and Exits
+- Low Volatility
+- Market Microstructure
+- Carry Systems
+- Volatility
+- Options Risk
+- Equity Valuation
+- Market Methodology
+- Momentum
+- Market Reversal
+- Stock and Index Ranking
+
+Research these topics across stocks, commodities, indices, cryptocurrency, agricultural commodities, futures, options, interest rates and bonds.
+
+Cover Indian and international financial markets without geographical restrictions.
+
+These are initial research topics, not limitations. Discover additional relevant categories and subcategories during the research.
+
+2. Global Resource Discovery
+
+We need to find as many relevant resources as possible globally, without any predetermined numerical target.
+
+For example, Larry Connors is one author. We need to investigate:
+
+- How many books he has written.
+- How many research articles he has published.
+- How many distinct strategies are documented in his books.
+- How many relevant videos, interviews and lectures are available.
+- Which resources we already possess.
+- Which resources we are missing.
+- Exact source links supporting these findings.
+
+Larry Connors is simply one example. There may be thousands of relevant authors and researchers that we have not yet discovered.
+
+Explore each author's bibliography, references, citations, co-authors, related publications and associated institutions to discover additional resources.
+
+Do not restrict yourself to popular authors or the first few search results.
+
+I do not want fabricated numbers, assumptions or estimates presented as facts. Every count must be supported by individually identifiable resources.
+
+If the actual total cannot be established, report the verified count and acknowledge the unknown remaining coverage.
+
+For every discovered resource, provide its exact title, author, publication year, category, resource type and original source link. Include DOI or ISBN wherever available.
+
+Avoid double-counting resources appearing in multiple categories, platforms or collections.
+
+3. Research Platforms and Sources
+
+Use Agent Reach extensively and explore all accessible research platforms.
+
+Academic research
+
+- Google Scholar
+- SSRN
+- arXiv
+- OpenAlex
+- Crossref
+- Semantic Scholar
+- RePEc
+- NBER
+- JSTOR
+- ScienceDirect
+- Springer
+- Wiley
+- University repositories
+- Academic journals
+- Conference archives
+
+Books and author bibliographies
+
+- Google Books
+- WorldCat
+- Open Library
+- Internet Archive
+- Official publisher websites
+- Author websites
+- University and public library catalogues
+- Amazon book listings
+- Goodreads
+
+Institutional and practitioner research
+
+- AQR Capital Management
+- Two Sigma
+- Man Group
+- Research Affiliates
+- Robeco
+- MSCI
+- S&P Global
+- CFA Institute
+- Quantpedia
+- Stock exchanges
+- Hedge funds
+- Asset management companies
+- Central banks
+- Financial research institutions
+
+Internet and community research
+
+- YouTube
+- Reddit
+- X/Twitter
+- GitHub
+- Quantitative finance forums
+- Quantitative trading blogs
+- Financial newsletters
+- Podcasts
+- Author interviews
+- Conference recordings
+- Trading research communities
+
+Do not limit the research to these platforms. Discover additional relevant sources organically.
+
+Use community sources for discovery, but independently verify important findings through original or authoritative sources wherever possible.
+
+4. Existing Resource Collections
+
+We already have several research collections available at the following locations:
+
+/run/user/1000/gvfs/smb-share:server=192.168.4.50,share=research
+
+/run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share
+
+/run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/Objective rule based biblography
+
+/run/user/1000/gvfs/smb-share:server=192.168.4.50,share=share/Manan Pujara/books download
+
+/home/server/Downloads/research-task/books download
+
+Inspect these locations and categorize all relevant existing research resources.
+
+Compare the existing collection against newly discovered resources.
+
+Clearly differentiate between:
+
+- Resources we already possess.
+- Resources missing from our collection.
+- Duplicate resources.
+- Resources available freely online.
+- Resources requiring paid access.
+- Resources requiring further verification.
+
+Do not download, delete, move, rename or modify existing resources.
+
+Downloading will be a separate phase after sufficient research has been completed.
+
+5. Long-Horizon Research Execution
+
+This is a long-horizon research assignment that could continue for days or weeks.
+
+Do not treat it as a conventional research task that finishes after a few searches or an initial report.
+
+Refer to the latest official Claude Code documentation and credible examples of how organizations conduct long-running autonomous research using Claude Code and other AI agents.
+
+Use relevant skills, subagents, parallel research capabilities, context management and persistent research checkpoints wherever appropriate.
+
+Maintain the research state in persistent local files so the work can continue across context compaction, usage limits, interrupted sessions and system restarts.
+
+Continuously repeat the following research cycle:
+
+1. Discover resources.
+2. Verify sources.
+3. Expand author bibliographies and citation networks.
+4. Categorize resources.
+5. Remove duplicate counting.
+6. Compare with existing local resources.
+7. Update verified statistics.
+8. Identify unexplored areas.
+9. Save progress.
+10. Continue researching.
+
+Do not stop simply because an initial report has been generated or a research batch is complete.
+
+Explore alternative search terminology, additional research platforms, historical publications, citation networks and related authors.
+
+Only consider a topic provisionally covered when repeated independent research passes produce very few new relevant results.
+
+Do not claim exhaustive global coverage without supporting evidence.
+
+Spend the majority of time and tokens on actual research, rather than building infrastructure, implementing strategies or developing software.
+
+6. Final HTML Research Dashboard
+
+Create a single, standalone HTML file with a professional, modern, minimal white-themed user interface.
+
+The dashboard should be designed so that anyone, including a non-technical person, can understand the scale of our research immediately and then progressively explore deeper details.
+
+Numbers are the first priority. Research details are the second priority. Visualizations are the third priority.
+
+A. Executive Overview
+
+Display prominent numerical KPI cards for:
+
+- Total unique verified resources
+- Total unique authors
+- Total books
+- Total research papers
+- Total articles
+- Total videos
+- Total identifiable strategies
+- Resources already available locally
+- Resources missing from our collection
+- Resources requiring verification
+- Duplicate resources identified
+
+All numbers must be calculated from actual research records.
+
+B. Category-wise Bifurcation
+
+For each research category, display:
+
+- Total unique resources
+- Books
+- Research papers
+- Articles
+- Videos
+- Authors
+- Identifiable strategies
+- Resources we possess
+- Resources we are missing
+
+Every category should be clickable, allowing users to explore its underlying records.
+
+C. Asset-class Bifurcation
+
+Show resource counts across:
+
+- Stocks
+- Indices
+- Commodities
+- Agricultural commodities
+- Crypto
+- Futures
+- Options
+- Bonds
+- Interest rates
+- Other relevant asset classes
+
+D. Author-wise Bifurcation
+
+Create an expandable author directory displaying:
+
+- Author name
+- Verified books
+- Research papers
+- Articles
+- Videos
+- Documented strategies
+- Existing local resources
+- Missing resources
+
+Clicking an author should reveal their verified bibliography and exact source links.
+
+E. Complete Resource Catalogue
+
+Provide a searchable and filterable catalogue containing every discovered resource.
+
+Include filters for category, author, asset class, publication year, resource type, availability and verification status.
+
+Every reported count should be traceable to the underlying resource records.
+
+F. Existing vs Missing Resources
+
+Create a clear comparison showing:
+
+- What we already have.
+- What we have discovered.
+- What we need to acquire in the next phase.
+- What is available freely.
+- What requires paid access.
+
+G. Interactive Knowledge Graph
+
+Create a lightweight interactive knowledge graph showing verified relationships between:
+
+- Research categories
+- Authors
+- Books
+- Research papers
+- Strategies
+- Asset classes
+
+For example:
+
+Trend Following → Author → Book → Strategy → Applicable Asset Classes
+
+Allow users to explore connected nodes and inspect their supporting source records.
+
+Use the knowledge graph as a visual exploration tool, not as a replacement for accurate numerical statistics or detailed tables.
+
+H. Research Coverage
+
+Display:
+
+- Platforms explored
+- Completed research areas
+- Pending research areas
+- Unverified resources
+- Newly discovered resources
+- Research progress over time
+- Known research limitations
+
+Design Requirements
+
+- White background.
+- Clean institutional research aesthetic.
+- Large, prominent numerical statistics.
+- Minimal accent colors.
+- Clean typography and generous spacing.
+- Interactive charts and expandable tables.
+- Search and filtering.
+- Drill-down navigation.
+- Lightweight knowledge graph.
+- No unnecessary animations.
+- No excessive theoretical explanations.
+- No fabricated placeholder data.
+
+Keep frontend development minimal. This is a research dashboard, not a full-scale website or application.
+
+Update the same HTML report incrementally as research progresses.
+
+The current phase is strictly concerned with discovering, verifying, counting and categorizing resources. We will decide which resources to download in the next phase.
+
+Do not return only a research plan. Begin actual research and continue autonomously within available operational limits. 
