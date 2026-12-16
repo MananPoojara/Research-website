@@ -3,6 +3,10 @@ https://app.notion.com/p/AI-Research-Universe-416f13cb9b038060a87ec6ebdebad13c?s
 https://attempted-copied-treo-carb.trycloudflare.com
 
 
+https://docs.google.com/document/u/0/d/1mhvZWUh7WszzGEtSg02OD_3jdLd8a2GLelSeo8wTXgE/mobilebasic
+
+
+
 https://www.notion.so/Ai-Resource-2db508e6e3af80ac985bc6215bd9350b
 
 
