@@ -873,9 +873,6 @@ Design Requirements
 
 https://chatgpt.com/share/6b2b4c7b-4ad8-83ee-8e0c-06f18ec93fe9
 
-Keep frontend development minimal. This is a research dashboard, not a full-scale website or application.
-
-Update the same HTML report incrementally as research progresses.
 
 The current phase is strictly concerned with discovering, verifying, counting and categorizing resources. We will decide which resources to download in the next phase.
 
