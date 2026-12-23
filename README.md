@@ -854,6 +854,25 @@ Design Requirements
 - No excessive theoretical explanations.
 - No fabricated placeholder data.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://chatgpt.com/share/6b2b4c7b-4ad8-83ee-8e0c-06f18ec93fe9
+
 Keep frontend development minimal. This is a research dashboard, not a full-scale website or application.
 
 Update the same HTML report incrementally as research progresses.
