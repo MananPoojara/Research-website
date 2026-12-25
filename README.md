@@ -10,6 +10,12 @@ https://docs.google.com/document/u/0/d/1mhvZWUh7WszzGEtSg02OD_3jdLd8a2GLelSeo8wT
 https://www.notion.so/Ai-Resource-2db508e6e3af80ac985bc6215bd9350b
 
 
+
+https://drive.google.com/file/d/1IdnuQgEQMfaOnMoFnK_crVdpwzoxw3uc/view?usp=sharing
+
+
+
+
 Q4 and post-midterm seasonality remain overwhelmingly bullish.
 Historically, the fourth quarter has been the strongest quarter of the year for the S&P 500 in terms of consistency of positive returns. Over roughly the past 80 years, Q4 has produced a positive return about 80% of the time, compared with approximately 60%–64% for the other three quarters.
 The midterm election cycle adds another powerful seasonal tailwind. Stocks have historically performed particularly well as the uncertainty surrounding midterm elections is removed. Depending on the precise starting period used, recent historical studies put the S&P 500's positive rate during Q4 of midterm years at roughly 83%–85%. 
