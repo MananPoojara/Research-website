@@ -11,8 +11,7 @@ https://www.notion.so/Ai-Resource-2db508e6e3af80ac985bc6215bd9350b
 
 
 
-https://drive.google.com/file/d/1IdnuQgEQMfaOnMoFnK_crVdpwzoxw3uc/view?usp=sharing
-
+https://drive.google.com/file/d/1SGx97R1Ulm27M-7FujrH9pokieG1g9G9/view?usp=sharing
 
 
 
